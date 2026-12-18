@@ -6,19 +6,20 @@
 
 # Test info
 
-- Name: api/me/me-unauthorized.spec.ts >> GET /me trả về 401 khi chưa có session cookie
-- Location: tests/api/me/me-unauthorized.spec.ts:3:5
+- Name: api/auth/login.spec.ts >> API — Auth Login >> POST /api/auth/login thành công với credentials hợp lệ
+- Location: tests/api/auth/login.spec.ts:6:7
 
 # Error details
 
 ```
-Error: apiRequestContext.get: getaddrinfo ENOTFOUND be-truytimkhobau-sc.attops.net
+Error: apiRequestContext.post: getaddrinfo ENOTFOUND be-truytimkhobau-sc.attops.net
 Call log:
-  - → GET https://be-truytimkhobau-sc.attops.net/me
-    - user-agent: Playwright/1.60.0 (x64; ubuntu 26.04) node/22.23 CI/1
+  - → POST https://be-truytimkhobau-sc.attops.net/api/auth/login
+    - user-agent: Playwright/1.60.0 (x64; ubuntu 26.04) node/22.24 CI/1
     - accept: */*
     - accept-encoding: gzip,deflate,br
     - content-type: application/json
+    - content-length: 50
 
 ```
 
@@ -45,12 +46,12 @@ Call log:
   18 |   }
   19 | 
   20 |   protected post(path: string, options?: ApiPostOption): Promise<APIResponse> {
-  21 |     return this.request.post(this.resolveUrl(path), options);
+> 21 |     return this.request.post(this.resolveUrl(path), options);
+     |                         ^ Error: apiRequestContext.post: getaddrinfo ENOTFOUND be-truytimkhobau-sc.attops.net
   22 |   }
   23 | 
   24 |   protected get(path: string, options?: ApiGetOption): Promise<APIResponse> {
-> 25 |     return this.request.get(this.resolveUrl(path), options);
-     |                         ^ Error: apiRequestContext.get: getaddrinfo ENOTFOUND be-truytimkhobau-sc.attops.net
+  25 |     return this.request.get(this.resolveUrl(path), options);
   26 |   }
   27 | 
   28 |   protected put(path: string, options?: ApiPutOption): Promise<APIResponse> {

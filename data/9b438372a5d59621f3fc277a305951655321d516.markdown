@@ -6,16 +6,16 @@
 
 # Test info
 
-- Name: api/quest/stages-unauthorized.spec.ts >> API — Quest Stages (Unauthorized) >> GET /api/quest/stages trả về 401 khi chưa có session cookie
-- Location: tests/api/quest/stages-unauthorized.spec.ts:4:7
+- Name: api/me/me-unauthorized.spec.ts >> GET /me trả về 401 khi chưa có session cookie
+- Location: tests/api/me/me-unauthorized.spec.ts:3:5
 
 # Error details
 
 ```
 Error: apiRequestContext.get: getaddrinfo ENOTFOUND be-truytimkhobau-sc.attops.net
 Call log:
-  - → GET https://be-truytimkhobau-sc.attops.net/api/quest/stages
-    - user-agent: Playwright/1.60.0 (x64; ubuntu 26.04) node/22.23 CI/1
+  - → GET https://be-truytimkhobau-sc.attops.net/me
+    - user-agent: Playwright/1.60.0 (x64; ubuntu 26.04) node/22.24 CI/1
     - accept: */*
     - accept-encoding: gzip,deflate,br
     - content-type: application/json
